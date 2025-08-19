@@ -1,0 +1,191 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+:root {
+    --azul-claro: #6CB2E8;
+    --azul-escuro: #2A3D6D;
+    --cinza-claro: #F4F6F9;
+    --cinza-escuro: #2F2F2F;
+    --verde-claro: #A1D6B2;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+    background-color: #F9F9F9;
+    color: var(--cinza-escuro);
+    margin: 0;
+    padding: 0;
+}
+
+/* Estilo do Header */
+header {
+    background-color: var(--azul-escuro);
+    padding: 20px 0;
+}
+
+.nav-link {
+    color: white;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin: 0 15px;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--azul-claro);
+}
+
+/* Estilo do início */
+.inicio-fundo {
+    background-image: url('img/4965007.jpg');
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    height: 400px;
+}
+
+.esquerda-conteudo {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.botao-inicio {
+    background-color: var(--azul-claro);
+    border-radius: 50px;
+    border: none;
+    padding: 15px 30px;
+    color: white;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.botao-inicio:hover {
+    background-color: var(--verde-claro);
+}
+
+.display-4 {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Seção O que foi a Tropicália */
+#tropicalia {
+    position: relative;
+    background: url('img/flor.png') no-repeat top right, url('img/flor-esquerda.png') bottom left;
+    background-size: 150px 150px;
+    padding: 50px 0;
+}
+
+#tropicalia h2 {
+    font-family: 'Pacifico', cursive;
+    font-size: 2.5em;
+    color: var(--azul-escuro);
+}
+
+#tropicalia .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Estilo da galeria */
+#galeria {
+    background-color: var(--cinza-claro);
+    padding: 30px 0;
+}
+
+.fundo-galeria {
+    background: url('img/flor-bottom-direita.png') no-repeat bottom right;
+    background-size: 180px 180px;
+}
+
+#galeria .row img {
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+#galeria .row img:hover {
+    transform: scale(1.05);
+}
+
+/* Estilo do contato */
+#contato {
+    background-image: url('img/4965007.jpg');
+    background-size: cover;
+    padding: 50px 0;
+    color: white;
+}
+
+.formulario {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    font-weight: bold;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.formulario button {
+    background-color: var(--azul-claro);
+    color: white;
+    border: none;
+    font-weight: bold;
+    padding: 10px 30px;
+    border-radius: 30px;
+    transition: background-color 0.3s ease;
+}
+
+.formulario button:hover {
+    background-color: var(--verde-claro);
+}
+
+.form-control {
+    background-color: var(--cinza-claro);
+    border-radius: 8px;
+    padding: 10px;
+}
+
+/* Estilo do menu de acessibilidade */
+.menu-acessibilidade {
+    position: fixed;
+    top: 2rem;
+    right: 20px;
+    z-index: 1000;
+}
+
+.rotacao-botao {
+    transform: rotate(-90deg);
+    transform-origin: right center;
+}
+
+.opcoes-acessibilidade {
+    display: none;
+    margin-top: 10px;
+    flex-direction: column;
+}
+
+.apresenta-lista {
+    display: flex;
+}
+
+.opcoes-acessibilidade button {
+    margin-bottom: 5px;
+    background-color: var(--azul-escuro);
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    transition: background-color 0.3s ease;
+}
+
+.opcoes-acessibilidade button:hover {
+    background-color: var(--verde-claro);
+}
